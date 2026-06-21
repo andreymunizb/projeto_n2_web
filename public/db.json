@@ -1,0 +1,34 @@
+{
+  "eventos": [
+    { 
+      "id": 1, 
+      "tipo": "Palestra", 
+      "titulo": "Introdução ao React e PWA", 
+      "data": "20/10 às 14h", 
+      "local": "Auditório Principal", 
+      "certificado": true,
+      "descricao": "Nesta palestra você aprenderá os conceitos básicos de React, hooks, states e como converter seu site em um Progressive Web App utilizando LocalStorage.",
+      "imagem": "/foto-react.jpg"
+    },
+    { 
+      "id": 2, 
+      "tipo": "Oficina", 
+      "titulo": "Criando interfaces com Figma", 
+      "data": "21/10 às 09h", 
+      "local": "Laboratório 3", 
+      "certificado": false,
+      "descricao": "Aprenda a prototipar interfaces modernas, responsivas e profissionais utilizando o Figma, a ferramenta padrão do mercado de UI/UX.",
+      "imagem": "/foto-figma.png"
+    },
+    { 
+      "id": 3, 
+      "tipo": "Minicurso", 
+      "titulo": "Lógica de Programação com JS", 
+      "data": "22/10 às 13h", 
+      "local": "Laboratório 1", 
+      "certificado": true,
+      "descricao": "Neste minicurso prático, resolveremos algoritmos e aprenderemos os fundamentos da linguagem JavaScript.",
+      "imagem": "/foto-js.jpg"
+    }
+  ]
+}
